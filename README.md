@@ -1,6 +1,8 @@
 # いろいろなサンプル
 
-** PowerShell のファイルは UTF8 with BOMで保存してください **
+## 注意事項
+
+**PowerShell のファイルは UTF8 with BOMで保存してください**
 
 ## PowerShell
 
