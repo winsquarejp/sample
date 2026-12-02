@@ -27,8 +27,8 @@
 
 #### クラシック環境
 
-| No    | 対象                 | Read |
-| ----- | -------------------- | ---- |
-| 0210. | WebPart in Page      | ---  |
-| 0220. | WebPart in List Form | ---  |
-| 0230. | WebPart in List View | ---  |
+| No    | 対象                 | Read                                                                                                                                |
+| ----- | -------------------- | ----------------------------------------------------------------------------------------------------------------------------------- |
+| 0210. | WebPart in Page      | [0211_Get-Classic-Page-WebParts.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0211_Get-Classic-Page-WebParts.ps1) |
+| 0220. | WebPart in List Form | [0221_Get-Classic-Form-WebParts.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0221_Get-Classic-Form-WebParts.ps1) |
+| 0230. | WebPart in List View | [0231_Get-Classic-View-WebParts.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0231_Get-Classic-View-WebParts.ps1) |
