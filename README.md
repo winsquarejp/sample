@@ -8,13 +8,13 @@
 
 ### SharePoint
 
-| No    | 対象                | Create | Read | Update | Delete |
-| ----- | ------------------- | ------ | ---- | ------ | ------ |
-| 0010. | Site                | ---    | ---  | ---    | ---    |
-| 0020. | List/Library        | ---    | ---  | ---    | ---    |
-| 0030. | List/Library Column | ---    | ---  | ---    | ---    |
-| 0040. | List/Library Items  | ---    | ---  | ---    | ---    |
-| 0050. | WebParts            | ---    | ---  | ---    | ---    |
+| No    | 対象                | Create                                                                                                              | Read                                                                                                                  | Update | Delete |
+| ----- | ------------------- | ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- | ------ | ------ |
+| 0010. | Site                | ---                                                                                                                 | ---                                                                                                                   | ---    | ---    |
+| 0020. | List/Library        | ---                                                                                                                 | ---                                                                                                                   | ---    | ---    |
+| 0030. | List/Library Column | [0031_Add-PnP-ListFiled.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0031_Add-PnP-ListFiled.ps1) | [0032_Get-PnP-ListFields.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0032_Get-PnP-ListFields.ps1) | ---    | ---    |
+| 0040. | List/Library Items  | ---                                                                                                                 | ---                                                                                                                   | ---    | ---    |
+| 0050. | WebParts            | ---                                                                                                                 | ---                                                                                                                   | ---    | ---    |
 
 #### 権限設定
 
