@@ -149,7 +149,7 @@ if (-not (Test-Path($logFolderPath))) {
 Start-Transcript $ScriptLogFile
 
 try {
-    $pnpConnection = Connect-PnPOnline -Url $siteUrl -UseWebLogin -ReturnConnection
+    $pnpConnection = Connect-PnPOnline -Url $siteUrl -Interactive -ReturnConnection
 
     $Context = Get-PnPContext -Connection $pnpConnection
 

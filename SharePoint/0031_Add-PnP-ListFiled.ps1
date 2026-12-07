@@ -32,7 +32,7 @@
 
 param(
   # 対象サイト
-  [string]$siteUrl = "",
+  [string]$siteUrl = "https://tenant.sharepoint.com/sites/siteName",
   # クライアントID
   [string]$appId = "",
   # テナントID
@@ -221,11 +221,12 @@ if (-not (Test-Path($logFolderPath))) {
 
 try {
 
-  Write-Green "SharePoint への認証（証明書使用）"
-  $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint -ReturnConnection
+  Write-Green "SharePoint への認証（ブラウザログイン使用）"
+  $pnpConnection = Connect-PnPOnline -Url $siteUrl -Interactive -ReturnConnection
 
-  # Write-Green "SharePoint への認証（Webログイン使用）"
-  # $pnpConnection = Connect-PnPOnline -Url $siteUrl -UseWebLogin -ReturnConnection
+  # Write-Green "SharePoint への認証（証明書使用）"
+  # $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint -ReturnConnection
+
 
   # 列の作成
   New-ColumnField
