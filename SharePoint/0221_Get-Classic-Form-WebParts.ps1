@@ -22,9 +22,9 @@ param(
     # 対象サイト
     [string]$siteUrl = "https://tenantName.sharepoint.com/sites/siteName/",
     # リスト名
-    [string]$listName = "対象のリスト名",
+    [string]$listName = "対象のリストの表示名",
     # 文字コード
-    [string]$Encording = "default",
+    [string]$Encoding = "default",
     # スクリプトファイルフォルダ、ファイル名
     [string]$scriptParentPath = [string](Split-Path -Parent $MyInvocation.MyCommand.Path),
     [string]$ScriptFileName = [string]([System.IO.Path]::GetFileNameWithoutExtension($MyInvocation.MyCommand.Path)),
@@ -136,7 +136,7 @@ function Get-ListForm {
         }
     }
     # 配列を、CSV ファイルに出力
-    $Datas | Export-Csv -Path $resultFormCsvFile -NoTypeInformation -Encoding $Encording
+    $Datas | Export-Csv -Path $resultFormCsvFile -NoTypeInformation -Encoding $Encoding
 }
 
 #endRegion

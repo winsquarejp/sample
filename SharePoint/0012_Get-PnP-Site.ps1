@@ -152,7 +152,7 @@ try {
     $pnpConnection = Connect-PnPOnline -Url $siteUrl -Interactive -ReturnConnection
 
     # Write-Green "SharePoint への認証（証明書使用）"
-    # $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint
+    # $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint -ReturnConnection
 
     Get-AllWebs
 }

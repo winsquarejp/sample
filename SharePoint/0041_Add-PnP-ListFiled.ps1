@@ -33,14 +33,14 @@
 param(
   # 対象サイト
   [string]$siteUrl = "https://tenant.sharepoint.com/sites/siteName",
-  # クライアントID
-  [string]$appId = "",
-  # テナントID
-  [string]$Tenant = "",
-  # 証明書の拇印
-  [string]$Thumbprint = "",
+  # # クライアントID
+  # [string]$appId = "",
+  # # テナントID
+  # [string]$Tenant = "",
+  # # 証明書の拇印
+  # [string]$Thumbprint = "",
   # リスト名
-  [string]$listName = "",
+  [string]$listName = "対象のリストの表示名",
   # 列を作成するためのサンプルデータ
   ## 以下は作成しない
   ## 参照 (このサイトにある既存の情報)
@@ -226,7 +226,6 @@ try {
 
   # Write-Green "SharePoint への認証（証明書使用）"
   # $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint -ReturnConnection
-
 
   # 列の作成
   New-ColumnField

@@ -18,21 +18,20 @@
     .LASTUPDATE
         2024/07/02
 ------------------------------------------------------------ #>
-
 param(
     # 対象サイト
     [string]$siteUrl = "https://tenantName.sharepoint.com/sites/siteName/",
     # sitePages ライブラリ
     [string]$listName = "サイトのページ", # or "SitePages"
     # 文字コード
-    [string]$Encording = "default",
+    [string]$Encoding = "default",
     # スクリプトファイルフォルダ、ファイル名
     [string]$scriptParentPath = [string](Split-Path -Parent $MyInvocation.MyCommand.Path),
     [string]$ScriptFileName = [string]([System.IO.Path]::GetFileNameWithoutExtension($MyInvocation.MyCommand.Path)),
     # 日付
     [string]$dateString = [string](Get-Date -Format "yyyyMMdd-HHmmss"),
     # 出力ファイル名(ページ)
-    [string]$resultPageCsvFile = [string](Join-Path $scriptParentPath ($ScriptFileName + "-result" + $dateString + ".csv")),
+    [string]$resultPageCsvFile = [string](Join-Path $scriptParentPath ($ScriptFileName + "-result-" + $dateString + ".csv")),
     # transcript 保存用フォルダ、ファイル名
     [string]$logFolderPath = [string](Join-Path $scriptParentPath "Log"),
     [string]$ScriptLogFile = [string](Join-Path $logFolderPath ($ScriptFileName + "-Log-" + $dateString + ".log"))
@@ -122,7 +121,7 @@ function Get-WebPartsinPage {
         }
     }
     # 配列を、CSV ファイルに出力
-    $Datas | Export-Csv -Path $resultPageCsvFile -NoTypeInformation -Encoding $Encording
+    $Datas | Export-Csv -Path $resultPageCsvFile -NoTypeInformation -Encoding $Encoding
 }
 #endRegion
 

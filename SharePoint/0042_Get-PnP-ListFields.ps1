@@ -28,24 +28,25 @@
 
     .LASTUPDATE
         2026/11/02
------------------------------------------------------------- #>param(
+------------------------------------------------------------ #>
+param(
     # 対象サイト
     [string]$siteUrl = "https://tenant.sharepoint.com/sites/siteName",
-    # クライアントID
-    [string]$appId = "",
-    # テナントID
-    [string]$Tenant = "",
-    # 証明書の拇印
-    [string]$Thumbprint = "",
+    # # クライアントID
+    # [string]$appId = "",
+    # # テナントID
+    # [string]$Tenant = "",
+    # # 証明書の拇印
+    # [string]$Thumbprint = "",
     # リスト名
-    [string]$listName = "",
+    [string]$listName = "対象のリストの表示名",
     # スクリプトファイルフォルダ、ファイル名
     [string]$scriptParentPath = [string](Split-Path -Parent $MyInvocation.MyCommand.Path),
     [string]$ScriptFileName = [string]([System.IO.Path]::GetFileNameWithoutExtension($MyInvocation.MyCommand.Path)),
     # 日付
     [string]$dateString = [string](Get-Date -Format "yyyyMMdd-HHmmss"),
     # 文字コード
-    [string]$Encording = "default",
+    [string]$Encoding = "default",
     # 出力ファイル名
     [string]$resultFile = [string](Join-Path $scriptParentPath ($ScriptFileName + "-result-" + $dateString + ".csv")),
     # transcript 保存用フォルダ、ファイル名
@@ -147,7 +148,7 @@ function Get-listField {
     }
 
     # 出力ファイル名
-    $outputDatas | Export-Csv -Path $resultFile -Encoding $Encording -NoTypeInformation
+    $outputDatas | Export-Csv -Path $resultFile -Encoding $Encoding -NoTypeInformation
 }
 #endRegion
 
@@ -171,7 +172,6 @@ if (-not (Test-Path($logFolderPath))) {
 Start-Transcript $ScriptLogFile
 
 try {
-    Write-Green $siteUrl "への接続"
 
     Write-Green "SharePoint への認証（ブラウザログイン使用）"
     $pnpConnection = Connect-PnPOnline -Url $siteUrl -Interactive -ReturnConnection

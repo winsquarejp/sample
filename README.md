@@ -8,28 +8,28 @@
 
 ### SharePoint
 
-|  No   |        対象         | Create | File                                                                                                                  | 備考 |
-| :---: | :-----------------: | ------ | --------------------------------------------------------------------------------------------------------------------- | ---- |
-| 0010. |        Site         | Create | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Read   | [0012_Get-PnP-Site.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0012_Get-PnP-Site.ps1)             | ---  |
-| 0020. |        List         | Create | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Read   | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Update | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Delete | ---                                                                                                                   | ---  |
-| 0030. |       Library       | Create | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Read   | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Update | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Delete | ---                                                                                                                   | ---  |
-| 0040. | List/Library Column | Create | [0041_Add-PnP-ListFiled.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0041_Add-PnP-ListFiled.ps1)   | ---  |
-|   ↑   |          ↑          | Read   | [0042_Get-PnP-ListFields.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0042_Get-PnP-ListFields.ps1) | ---  |
-| 0050. |     List Items      | Create | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Read   | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Update | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Delete | ---                                                                                                                   | ---  |
-| 0050. |    Library Items    | Create | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Read   | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Update | ---                                                                                                                   | ---  |
-|   ↑   |          ↑          | Delete | ---                                                                                                                   | ---  |
+|  No   |        対象         | Create   | File                                                                                                                  | 備考                     |
+| :---: | :-----------------: | -------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------ |
+| 0010. |        Site         | Create   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Read     | [0012_Get-PnP-Site.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0012_Get-PnP-Site.ps1)             | ---                      |
+| 0020. |        List         | Create   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Read     | [0022_Get-PnP-List.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0022_Get-PnP-List.ps1)             | ---                      |
+|   ↑   |          ↑          | Update   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Delete   | ---                                                                                                                   | ---                      |
+| 0030. |       Library       | Create   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Read     | [0022_Get-PnP-List.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0022_Get-PnP-List.ps1)             | リストに対する処理と同一 |
+|   ↑   |          ↑          | Update   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Delete   | ---                                                                                                                   | ---                      |
+| 0040. | List/Library Column | Create   | [0041_Add-PnP-ListFiled.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0041_Add-PnP-ListFiled.ps1)   | ---                      |
+|   ↑   |          ↑          | Read     | [0042_Get-PnP-ListFields.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0042_Get-PnP-ListFields.ps1) | ---                      |
+| 0050. |     List Items      | Create   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Read     | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Update   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Delete   | ---                                                                                                                   | ---                      |
+| 0050. |    Library Items    | Upload   | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Read     | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Download | ---                                                                                                                   | ---                      |
+|   ↑   |          ↑          | Delete   | ---                                                                                                                   | ---                      |
 
 #### 権限設定
 
