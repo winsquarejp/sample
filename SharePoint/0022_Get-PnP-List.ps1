@@ -6,10 +6,10 @@
         SharePointリストの情報を取得する
 
     .PARAMETERS
-      $siteUrl     : 対象SPOサイトのURL
-      $appId       : クライアントID
-      $Tenant      : テナントID
-      $Thumbprint  : 証明書の拇印
+        $siteUrl     : 対象SPOサイトのURL
+        $appId       : クライアントID
+        $Tenant      : テナントID
+        $Thumbprint  : 証明書の拇印
 
     .LINK
 

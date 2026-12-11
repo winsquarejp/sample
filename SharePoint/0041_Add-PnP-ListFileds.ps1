@@ -9,12 +9,12 @@
         APIのアクセス許可 ： Sites.FullControl.All
 
     .PARAMETERS
-      $siteUrl     : 対象SPOサイトのURL
-      $appId       : クライアントID
-      $Tenant      : テナントID
-      $Thumbprint  : 証明書の拇印
-      $listName    : リスト名
-      $columnDatas : 列作成用データ
+        $siteUrl     : 対象SPOサイトのURL
+        $appId       : クライアントID
+        $Tenant      : テナントID
+        $Thumbprint  : 証明書の拇印
+        $listName    : リスト名
+        $columnDatas : 列作成用データ
 
     .LINK
       Add-PnPField

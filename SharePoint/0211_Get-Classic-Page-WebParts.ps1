@@ -8,8 +8,8 @@
         サイトコレクション管理者権限以上
 
     .PARAMETERS
-      $siteUrl     : 対象SPOサイトのURL
-      $listName    : リスト名 (サイトのページ or SitePages)
+        $siteUrl     : 対象SPOサイトのURL
+        $listName    : リスト名 (サイトのページ or SitePages)
 
     .OUTPUTS
         スクリプトと同一フォルダ内にCSV出力：0211_Get-Classic-Page-WebParts-result-yyyymmdd-hhmmss.csv

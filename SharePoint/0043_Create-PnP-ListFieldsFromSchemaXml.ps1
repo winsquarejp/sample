@@ -1,10 +1,10 @@
 ﻿<# ------------------------------------------------------------
     .NAME
-        .\0043_Create-PnP-ListFieldsFromSchemaXml.ps1
+      .\0043_Create-PnP-ListFieldsFromSchemaXml.ps1
 
     .DESCRIPTION
-        0042_Get-PnP-ListFields.ps1 で取得したSchemaXmlを用いて、SharePointリストに、列を作成する
-        SharePoint への認証は、アプリケーションIDと証明書の拇印を用いた方法を使用する
+      0042_Get-PnP-ListFields.ps1 で取得したSchemaXmlを用いて、SharePointリストに、列を作成する
+      SharePoint への認証は、アプリケーションIDと証明書の拇印を用いた方法を使用する
 
     .PARAMETERS
       $siteUrl     : 対象SPOサイトのURL
@@ -19,11 +19,11 @@
       https://pnp.github.io/powershell/cmdlets/Add-PnPFieldFromXml.html
 
     .OUTPUTS
-        該当のリストに列を追加
-        配下にlogフォルダを作成し、Transcriptログを出力
+      該当のリストに列を追加
+      配下にlogフォルダを作成し、Transcriptログを出力
 
     .LASTUPDATE
-        2024/10/02
+      2024/10/02
 ------------------------------------------------------------ #>
 
 param(

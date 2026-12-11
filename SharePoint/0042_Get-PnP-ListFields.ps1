@@ -9,17 +9,17 @@
         APIのアクセス許可 ： Sites.FullControl.All
 
     .PARAMETERS
-      $siteUrl     : 対象SPOサイトのURL
-      $appId       : クライアントID
-      $Tenant      : テナントID
-      $Thumbprint  : 証明書の拇印
-      $listName    : リスト名
+        $siteUrl     : 対象SPOサイトのURL
+        $appId       : クライアントID
+        $Tenant      : テナントID
+        $Thumbprint  : 証明書の拇印
+        $listName    : リスト名
 
     .LINK
-      Get-PnPField
-      https://pnp.github.io/powershell/cmdlets/Get-PnPField.html
-      FieldType Enum
-      https://learn.microsoft.com/ja-jp/dotnet/api/microsoft.sharepoint.client.fieldtype?view=sharepoint-csom
+        Get-PnPField
+        https://pnp.github.io/powershell/cmdlets/Get-PnPField.html
+        FieldType Enum
+        https://learn.microsoft.com/ja-jp/dotnet/api/microsoft.sharepoint.client.fieldtype?view=sharepoint-csom
 
     .OUTPUTS
         対象のリストの列情報を取得し、CSVファイルに出力

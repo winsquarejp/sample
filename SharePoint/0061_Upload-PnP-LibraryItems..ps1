@@ -8,11 +8,11 @@
 
 
     .PARAMETERS
-      $siteUrl            : 対象SPOサイトのURL
-      $appId              : クライアントID
-      $Tenant             : テナントID
-      $Thumbprint         : 証明書の拇印
-      $destLibraryURLPath : アップロード先ライブラリのURLPath
+        $siteUrl            : 対象SPOサイトのURL
+        $appId              : クライアントID
+        $Tenant             : テナントID
+        $Thumbprint         : 証明書の拇印
+        $destLibraryURLPath : アップロード先ライブラリのURLPath
 
     .LINK
         Add-PnPFile
