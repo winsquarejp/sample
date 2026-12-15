@@ -195,11 +195,11 @@ if (-not (Test-Path($logFolderPath))) {
 Start-Transcript $ScriptLogFile
 
 try {
-    # Write-Green "SharePoint への認証（ブラウザログイン使用）"
-    # $pnpConnection = Connect-PnPOnline -Url $siteUrl -Interactive -ReturnConnection
+    Write-Green "SharePoint への認証（ブラウザログイン使用）"
+    $pnpConnection = Connect-PnPOnline -Url $siteUrl -Interactive -ReturnConnection
 
-    Write-Green "SharePoint への認証（証明書使用）"
-    $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint -ReturnConnection
+    # Write-Green "SharePoint への認証（証明書使用）"
+    # $pnpConnection = Connect-PnPOnline -Url $siteUrl -Tenant $Tenant -ClientId $appId -Thumbprint $Thumbprint -ReturnConnection
 
     Write-white "ファイルのダウンロード処理"
     Download-Files
