@@ -70,6 +70,9 @@ SharePoint のクラシックUIでは、aspxページ内にWebパーツを配置
 
 ### Graph API
 
+| No    | 対象                                      | File                                                                                                                                        | 備考                                               |
+| ----- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
+| 2501. | Microsoft 365 管理センター メッセージ取得 | [2501_Get-MessageCenter_messages.ps1](https://github.com/winsquarejp/sample/blob/main/MSGraph/GraphAPI/2501_Get-MessageCenter_messages.ps1) | Microsoft 365 管理センターからメッセージを取得する |
 
 
 ### PowerShell
