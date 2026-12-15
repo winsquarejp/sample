@@ -38,7 +38,7 @@ param(
     # # リスト名
     # [string]$listName = "",
     # リスト/ライブラリ名
-    [string]$listName = "対象のリストの表示名",
+    [string]$listName = "対象のリスト・ライブラリの表示名",
     # スクリプトファイルフォルダ、ファイル名
     [string]$scriptParentPath = [string](Split-Path -Parent $MyInvocation.MyCommand.Path),
     [string]$ScriptFileName = [string]([System.IO.Path]::GetFileNameWithoutExtension($MyInvocation.MyCommand.Path)),
