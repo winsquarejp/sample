@@ -4,7 +4,7 @@
 
 **PowerShell のファイルは UTF8 with BOMで保存してください**
 
-## PowerShell
+## Microsoft 365
 
 ### SharePoint
 
@@ -59,10 +59,20 @@ SharePoint のクラシックUIでは、aspxページ内にWebパーツを配置
 | 0220. | WebPart in List Form | [0221_Get-Classic-Form-WebParts.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0221_Get-Classic-Form-WebParts.ps1) | フォーム内のWebパーツ一覧 |
 | 0230. | WebPart in List View | [0231_Get-Classic-View-WebParts.ps1](https://github.com/winsquarejp/sample/blob/main/SharePoint/0231_Get-Classic-View-WebParts.ps1) | ビュー内のWebパーツ一覧   |
 
-### On-Premises
+## On-Premises
+
+| No    | 対象                 | File                                                                                                      | 備考                                 |
+| ----- | -------------------- | --------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+| 2001. | ローカルファイル取得 | [2001_Get-FileInfo.ps1](https://github.com/winsquarejp/sample/blob/main/OnPremises/2001_Get-FileInfo.ps1) | ローカルのファイル情報取得           |
+| 2002. | 共有フォルダ情報取得 | [2002_Get-FileShare.ps1](https://github.com/winsquarejp/sample/blob/main/OnPremises/)                     | 管理共有以外の共有フォルダの情報取得 |
+
+## MSGraph
+
+### Graph API
 
 
 
+### PowerShell
 
 
-### MSGraph
+
