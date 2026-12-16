@@ -70,6 +70,8 @@ SharePoint のクラシックUIでは、aspxページ内にWebパーツを配置
 
 ### Graph API
 
+* Graph API を使用する際は、[Graph Explorer](https://developer.microsoft.com/en-us/graph/graph-explorer) にログインし、事前にレスポンス、APIのアクセス許可を確認する
+
 | No    | 対象                                      | File                                                                                                                                        | 備考                                               |
 | ----- | ----------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------- |
 | 2501. | Microsoft 365 管理センター メッセージ取得 | [2501_Get-MessageCenter_messages.ps1](https://github.com/winsquarejp/sample/blob/main/MSGraph/GraphAPI/2501_Get-MessageCenter_messages.ps1) | Microsoft 365 管理センターからメッセージを取得する |
