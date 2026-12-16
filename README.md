@@ -79,5 +79,9 @@ SharePoint のクラシックUIでは、aspxページ内にWebパーツを配置
 
 ### PowerShell
 
+| No    | 対象                             | File                                                                                                                      | 備考                              |
+| ----- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | --------------------------------- |
+| 2801. | MMSGraphを使ってユーザー一覧取得 | [2801_Get-EntraIdUsers.ps1](https://github.com/winsquarejp/sample/blob/main/MSGraph/PowerShell/2801_Get-EntraIdUsers.ps1) | Entra ID からユーザーの一覧を取得 |
+
 
 
