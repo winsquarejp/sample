@@ -150,25 +150,42 @@ function Get-ListItems {
         Write-White "[" $number " / " $listItems.Count "] ID : " $item.ID " `t Title : " $item.FieldValues.Title
         $number++
 
-        # カスタムオブジェクトの作成
+        Write-White "アイテムの添付ファイル処理"
+
+        Get-PnPProperty -ClientObject $item -Property AttachmentFiles -Connection $pnpConnection | Out-Null
+
+        $AttachmentFileName = ""
+        $AttachmentFileUrl = ""
+
+        foreach ($AttachmentFile in $item.AttachmentFiles) {
+            $AttachmentFileName += $AttachmentFile.FileName + ";"
+            $AttachmentFileUrl += $AttachmentFile.ServerRelativeUrl + ";"
+        }
+
+        $AttachmentFileName = $AttachmentFileName.TrimEnd(";")
+        $AttachmentFileUrl = $AttachmentFileUrl.TrimEnd(";")
+
+        Write-White "アイテムの列情報作成"
         # $item.FieldValues.内部名 にアイテムの列情報が格納されている
         $data = [PSCustomObject]@{
-            Id                = $item.ID
-            folder            = $item.FileSystemObjectType
-            FSObjType         = $item.FieldValues.FSObjType
-            FileDirRef        = $item.FieldValues.FileDirRef
-            Title             = $item.FieldValues.Title
-            Attachments       = $item.FieldValues.Attachments
-            Created_UTC       = [DateTime]($item.FieldValues.Created)
-            Modified_UTC      = [DateTime]($item.FieldValues.Modified)
-            Created_JST       = ([DateTime]($item.FieldValues.Created)).TolocalTime()
-            Modified_JST      = ([DateTime]($item.FieldValues.Modified)).TolocalTime()
-            authorLookupId    = $item.FieldValues.Author.LookupId
-            authorLookupValue = $item.FieldValues.Author.LookupValue
-            authorEmail       = $item.FieldValues.Author.Email
-            editorLookupId    = $item.FieldValues.Editor.LookupId
-            editorLookupValue = $item.FieldValues.Editor.LookupValue
-            editorEmail       = $item.FieldValues.Editor.Email
+            Id                 = $item.ID
+            folder             = $item.FileSystemObjectType
+            FSObjType          = $item.FieldValues.FSObjType
+            FileDirRef         = $item.FieldValues.FileDirRef
+            Title              = $item.FieldValues.Title
+            Attachments        = $item.FieldValues.Attachments
+            AttachmentFileName = $AttachmentFileName
+            AttachmentFileUrl  = $AttachmentFileUrl
+            Created_UTC        = [DateTime]($item.FieldValues.Created)
+            Modified_UTC       = [DateTime]($item.FieldValues.Modified)
+            Created_JST        = ([DateTime]($item.FieldValues.Created)).TolocalTime()
+            Modified_JST       = ([DateTime]($item.FieldValues.Modified)).TolocalTime()
+            authorLookupId     = $item.FieldValues.Author.LookupId
+            authorLookupValue  = $item.FieldValues.Author.LookupValue
+            authorEmail        = $item.FieldValues.Author.Email
+            editorLookupId     = $item.FieldValues.Editor.LookupId
+            editorLookupValue  = $item.FieldValues.Editor.LookupValue
+            editorEmail        = $item.FieldValues.Editor.Email
         }
         $outputData += $data
     }
